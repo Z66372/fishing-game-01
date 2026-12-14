@@ -1,5 +1,11 @@
 # Lantern Tide — A Day on the Pier
 
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Z66372/fishing-game-01/rank.svg)
+![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Z66372/fishing-game-01/reward.svg)
+
+Entered in the make.fun bounty [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200).
+
 An original fishing game built for the make.fun "Make the best fishing game" bounty
 (best-fishing-game-20261213-1200). Static files, no build step, no network:
 open `game/index.html` in desktop Chrome (or serve `game/` with any static server)
